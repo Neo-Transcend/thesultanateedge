@@ -474,12 +474,6 @@ footer .foot-brand .brand { font-size: 1.05rem; }
     radial-gradient(ellipse 60% 40% at 82% 86%, rgba(200, 170, 98, 0.09), transparent 62%),
     linear-gradient(180deg, #FCF9F6 0%, var(--ivory) 100%);
 }
-.hero.h-laamu::before {
-  background:
-    radial-gradient(ellipse 85% 55% at 70% 18%, rgba(200, 170, 98, 0.12), transparent 66%),
-    radial-gradient(ellipse 65% 45% at 18% 82%, rgba(217, 196, 147, 0.18), transparent 62%),
-    linear-gradient(180deg, #FBF8F4 0%, var(--ivory) 100%);
-}
 
 /* property page heroes are shorter */
 .hero.prop-hero { min-height: 62vh; }
